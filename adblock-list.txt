@@ -59,7 +59,6 @@ mangauptocats.com###upcat_ads3 > div
 mangauptocats.com###upcat_ads2 > div > a:last-child
 god-manga.com##main:nth-child(6) > div.content:first-child > div.ads:nth-child(3)
 108read.com##div.ads:nth-child(8)
-niceoppai.net###sct_top_banner > div.textwidget > center
 god-doujin.com###ads_02 > div > a:last-child > img.ads-resm.loading
 god-doujin.com###ads_04 > div > a:last-child > img.loading
 god-doujin.com###ads_03 > div > a:last-child > img.ads-resm.loading
@@ -87,7 +86,6 @@ sixmanga.com##div.wrap:nth-child(2) > div.body-wrap > div.ads.col-md-12.text-cen
 baan-series.co###floating_banner_top
 anime-sugoi.com###bt-ads
 moviethai.com##div.sponsor-banners:nth-child(3) > a > img.img-responsive
-niceoppai.net###sct_content > div.wpm_pag.mng_rdr:nth-child(4) > center:nth-child(9)
 mawtoload.com###sticky-banner > div.side-banner:first-child > a:first-child > img.entered.lazyloaded:first-child
 mawtoload.com###sticky-banner > div.side-banner:nth-child(2) > div > a:first-child > img.entered.lazyloaded:first-child
 mawtoload.com###banner-post > div > a:last-child > img.aligncenter.wp-image-27883.size-full.entered.lazyloaded:first-child
@@ -112,7 +110,6 @@ moodtoon.com###ads_05 > div > a:last-child > img.ads-resm.loading
 moodtoon.com###ads_03 > div > a:last-child > img.ads-resm.loading
 moodtoon.com###ads_04 > div > a:last-child > img
 moodtoon.com###ads_04 > div > a:last-child
-niceoppai.net###sct_content > div.wpm_pag.mng_rdr:nth-child(6) > center:nth-child(9)
 god-doujin.com###content > div.gd-ban.text-center:first-child
 god-doujin.com##.gd-ban
 go-manga.com###sticky-bottom
@@ -144,17 +141,72 @@ slow-manga.com##div.header-ads-section:nth-child(6)
 slow-manga.com##div.header-ads-section:nth-child(6) > a:nth-child(6)
 slow-manga.com##div.header-ads-section:nth-child(6) > a:nth-child(5)
 slow-manga.com##div.header-ads-section:nth-child(6) > a:nth-child(7)
-! --- Ad hosts (network) ---
+! --- Ad hosts & trackers (network) ---
 ||cdend.com^
 ||histats.com^
 ||ibit.ly^
 ||cutt.ly^
 ||cutly.ink^
+||cutly.art^
+||urll.to^
+||go2link.io^
 ||df-play.com^
 ||yut.red^
 ||888paruay.com^
 ||baanseriesnow.com^
 ||123-hd.net^
+||funky99.biz^
+||amb999.ai^
+||lottovipgo.com^
+||huaylike7.com^
+||joker123.org^
+||baccarat-xe.vip^
+||8xbet-vvip.co.com^
+||befunplay567.com^
+||phet168.com^
+||phet168.top^
+! --- Ad image CDNs (path-scoped where shared with content) ---
+||images-delivery.com^
+||cdn.mangablackcat.com/akjsoa/
+||miku-doujin.com/pic/
+||sv2.manga-now.com/wp-content/uploads/now-banners/
+! --- Third-party ad / popunder / push / tracker networks ---
+||pubadx.one^
+||a-ads.com^
+||nowedgigsman.com^
+||inppcdn.com^
+||onclckmn.com^
+||onclcktg.com^
+||onclckinp.com^
+||onclckmetrics.com^
+||onclckinpg.com^
+||onclckip.com^
+||onclckbnr.com^
+||onclckbn.net^
+||metricswpsh.com^
+||getclear.online^
+||bookmsg.com^
+||gstcpx.site^
+||uuidksinc.net^
+||betweendigital.com^
+||new-programmatic.com^
+||aqle3.com^
+||junior-shine.com^
+||diveinthebluesky.biz^
+||drimquop.com^
+||dtscout.com^
+||dtscdn.com^
+||mrktmtrcs.net^
+||crwdcntrl.net^
+||ozlinedsp.com^
+||yetansd.com^
+||onaudience.com^
+||rqtrk.eu^
+||digitalaudience.io^
+||adsrvr.org^
+||adnxs.com^
+||cm.g.doubleclick.net^
+||adspector.io^
 ! --- Ad banners and links on speed-manga, god-manga, go-manga ---
 speed-manga.com,god-manga.com,go-manga.com##a:has(> img[src*="728x200"])
 speed-manga.com,god-manga.com,go-manga.com##a:has(> img[src*="728x90"])
@@ -183,8 +235,78 @@ speed-manga.com##img[src*="728x90"]
 speed-manga.com##img[src*="image.cdend.com"]
 go-manga.com##.bigbanner
 go-manga.com##.adds
-speed-manga.com##.adds
 speed-manga.com##.dessert-frame
 speed-manga.com##.kln
 speed-manga.com##.manga-reader-notice
 speed-manga.com##.chdesc
+speed-manga.com##.tt_bfx
+speed-manga.com##a[data-bcl-url]
+! --- Top Thai manga / manhwa sites (audited via headless Chrome) ---
+! mangablackcat.com
+mangablackcat.com##[data-mbc-bottom-strip]
+mangablackcat.com##section[aria-label="Advertisements"]
+mangablackcat.com##a[rel~="sponsored"]
+! mgeko.cc
+mgeko.cc##ins.pubadx-slot
+mgeko.cc##.pubadx-offer
+mgeko.cc##.nsad
+mgeko.cc##.ad-container
+mgeko.cc##.mgr-ad-banner
+mgeko.cc##.mgr-ad-native
+mgeko.cc##.mgr-ad-rectangle
+mgeko.cc###dl-banner-728x90
+mgeko.cc##div:has(> iframe[title="offer"])
+mgeko.cc##iframe[src*="ad.a-ads.com"]
+mgeko.cc##iframe[src*="onclckbn.net"]
+! manga-lc.net
+manga-lc.net###block-34
+manga-lc.net##.text-centerd
+manga-lc.net##a[href*="comicgo.to"]
+manga-lc.net##img[src*="images-delivery.com"]
+manga-lc.net##img[data-src*="images-delivery.com"]
+manga-lc.net##a[href^="mailto:mrboondo@proton.me"]
+! nano-manga.com
+nano-manga.com###block-5
+nano-manga.com###block-6
+nano-manga.com##.okam-top
+nano-manga.com##.floating_content
+nano-manga.com##a[href*="cutt.ly"]
+! up-manga.com
+up-manga.com##.okam-top
+up-manga.com##.center_upmanga
+up-manga.com###sticky-bottom
+up-manga.com###sticky-bottom2
+up-manga.com###sticky-bottom3
+up-manga.com##.floating_content
+! dark-manga.com
+dark-manga.com##.okam-top
+dark-manga.com##.center_darkmanga
+dark-manga.com###sticky-bottom
+dark-manga.com###sticky-bottom2
+dark-manga.com###sticky-bottom3
+dark-manga.com##.floating_content
+! tanuki-manga.net (live domain; tanuki-manga.com serves placeholder)
+tanuki-manga.net##.ads
+! flash-manga.net (flash-manga.com redirects here)
+flash-manga.net##.header-ads-section
+flash-manga.net##a[href*="huaylike"]
+flash-manga.net##a[href*="joker123"]
+flash-manga.net##a[href*="cutt.ly"]
+flash-manga.net##img[src*="728x200"]
+! niceoppai.net (redesigned layout)
+niceoppai.net###text-2
+niceoppai.net###text-6
+niceoppai.net##.rads
+niceoppai.net###stage a[rel="nofollow"][target="_blank"]
+niceoppai.net##a[href*="ibit.ly"]
+niceoppai.net##a[href*="cutt.ly"]
+niceoppai.net##a[href*="baccarat-xe"]
+niceoppai.net##a[href*="8xbet"]
+niceoppai.net##a[href*="huaylike"]
+! manghaha.com
+manghaha.com##.ads-slot
+manghaha.com##.ads-fixed
+manghaha.com##a:has(> img[src*="miku-doujin.com/pic/"])
+! toon-y.com
+toon-y.com##.site-ad
+toon-y.com##[data-partner-banners]

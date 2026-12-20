@@ -165,11 +165,37 @@ slow-manga.com##div.header-ads-section:nth-child(6) > a:nth-child(7)
 ||befunplay567.com^
 ||phet168.com^
 ||phet168.top^
+||huc66.bar^
+||ufabet1688us.org^
+||pm8club.com^
+||ole77thai.com^
+||goldenbrownbakery.com^
+||engfootball.com^
+||multeeshop.com^
+||betflik-4u8.com^
+||xn--365-1kl1e3c8a5a9q.fan^
+||pg2u.biz^
+||sbobetauto.com^
+||ufa789goals.com^
+||infinitdenim.com^
+||x-venus.one^
+||miracle55-th.com^
+||pgslotfish4.com^
+||sexybaccarat168.bar^
+||d2fp4msr64qj75.cloudfront.net/riches909/
 ! --- Ad image CDNs (path-scoped where shared with content) ---
 ||images-delivery.com^
 ||cdn.mangablackcat.com/akjsoa/
 ||miku-doujin.com/pic/
 ||sv2.manga-now.com/wp-content/uploads/now-banners/
+||img-cdn.shirokami.me/ads/
+||cdn.anime5d.com/file/anime5d/banner/
+||cdn.anime5d.com/file/sksman/banner/
+||anime-seven.com/pic/webp/
+||banner.tonytonychopper.com^
+||streaming.tonytonychopper.com/ads/
+||googles.video/c2FnYW1lc2FnYW1lc2FnYW1lc2FnYW1lc2FnYW1lc2FnYW1lc2FnYW1l/
+||manage.player24k.com^
 ! --- Third-party ad / popunder / push / tracker networks ---
 ||pubadx.one^
 ||a-ads.com^
@@ -206,7 +232,16 @@ slow-manga.com##div.header-ads-section:nth-child(6) > a:nth-child(7)
 ||adsrvr.org^
 ||adnxs.com^
 ||cm.g.doubleclick.net^
+||stats.g.doubleclick.net^
 ||adspector.io^
+||adsco.re^
+||displayvertising.com^
+||d3mzokty951c5w.cloudfront.net^
+||premiumvertising.com^
+||d2j042cj1421wi.cloudfront.net^
+||whos.amung.us^
+||widgets.amung.us^
+||analytics.ahrefs.com^
 ! --- Ad banners and links on speed-manga, god-manga, go-manga ---
 speed-manga.com,god-manga.com,go-manga.com##a:has(> img[src*="728x200"])
 speed-manga.com,god-manga.com,go-manga.com##a:has(> img[src*="728x90"])
@@ -310,3 +345,86 @@ manghaha.com##a:has(> img[src*="miku-doujin.com/pic/"])
 ! toon-y.com
 toon-y.com##.site-ad
 toon-y.com##[data-partner-banners]
+! --- Top Thai anime streaming sites (audited via headless Chrome) ---
+! animeruka.com
+animeruka.com##[id^="ad-group-"]
+animeruka.com##[id^="animerukaads"]
+animeruka.com###box-footer-fix
+animeruka.com###box-side-l
+animeruka.com###box-side-r
+animeruka.com##.animeruka-banner
+animeruka.com##a[href*="//t.ly/"]
+! fairyanime.net
+fairyanime.net###kosana
+fairyanime.net###floating-banner-container
+fairyanime.net###floating-banner-container-left
+fairyanime.net###catfish-master-container
+fairyanime.net##.kosana-banner
+fairyanime.net##div:has(> a > img.kosana-banner)
+fairyanime.net##a[href*="//t.ly/"]
+fairyanime.net##a[href*="rebrand.ly"]
+! hit-anime.com (anime-hit.com redirects here)
+hit-anime.com###head_ads
+hit-anime.com###adsR
+hit-anime.com###ads_bottom
+hit-anime.com###randBads
+hit-anime.com##.adsend
+hit-anime.com##a[href*="rebrand.ly"]
+hit-anime.com##a[href*="d2fp4msr64qj75.cloudfront.net/riches909/"]
+! anime108z.com
+anime108z.com##aside.ad
+anime108z.com##.right-menu .adlf
+anime108z.com##.content-movie > .adlf > *
+anime108z.com##.adlf2
+anime108z.com##.adcen2
+anime108z.com##.adc
+anime108z.com##a[rel~="sponsored"]
+! animemomo.com
+animemomo.com##.promo-zone
+animemomo.com##.site-promo
+animemomo.com##.promo-html-lazy
+animemomo.com##a[rel~="sponsored"]
+! anime5d.com
+anime5d.com##.kln
+anime5d.com##.anime-ads1
+anime5d.com##.anime-ads3
+anime5d.com##.a5d-synp-ad
+anime5d.com##.sk-fl
+anime5d.com##div[id][style*="position:fixed"][style*="z-index: 103"]
+anime5d.com##.video-content > div[id][style*="z-index:200"]
+anime5d.com##a[rel~="sponsored"]
+anime5d.com##a:has(> img[src*="/banner/"])
+! anime-seven.com
+anime-seven.com###ads24
+anime-seven.com##p.center_lnwphp:has(> a > img[alt="Advertisement"])
+anime-seven.com##center:has(> a > img[alt="Advertisement"])
+anime-seven.com##a:has(> img[alt="Advertisement"])
+anime-seven.com##a:has(> img[src*="/pic/webp/"])
+anime-seven.com##a[href*="cutt.ly"]
+! anime-masterx.com
+anime-masterx.com##.banner-close
+anime-masterx.com##div.container > div.row > p.center_lnwphp
+anime-masterx.com##center > p:has(> a[rel~="nofollow"] > img)
+anime-masterx.com##img.img-responsive2
+anime-masterx.com##a[href*="cutt.ly"]
+anime-masterx.com##a[href*="//t.ly/"]
+anime-masterx.com##a[href*="heys.to"]
+anime-masterx.com##a[href*="betflik-4u8.com"]
+anime-masterx.com##a[href*="xn--365-1kl1e3c8a5a9q.fan"]
+anime-masterx.com##a[href*="goldenbrownbakery.com"]
+anime-masterx.com##a[href*="engfootball.com"]
+anime-masterx.com##a[href*="multeeshop.com"]
+! ahdzero.com (animehdzero.net redirects here)
+ahdzero.com##.ads-banner
+ahdzero.com##.player-ad-stack
+ahdzero.com##.floating-ads
+ahdzero.com##a[href*="cutt.ly"]
+ahdzero.com##a[href*="huc66.bar"]
+ahdzero.com##a[href*="ufabet1688us.org"]
+ahdzero.com##a[href*="pm8club.com"]
+ahdzero.com##a[href*="ole77thai.com"]
+ahdzero.com##a[href*="goldenbrownbakery.com"]
+! streaming.tonytonychopper.com (embed player on anime-th.com & fairyanime.net)
+streaming.tonytonychopper.com##.overlay
+streaming.tonytonychopper.com##.pl-ad-badge
+streaming.tonytonychopper.com##.afs_ads

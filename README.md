@@ -42,9 +42,9 @@ Use this if you don't run a filter-list adblocker (cosmetic rules only, except e
    - All cosmetic rules: https://raw.githubusercontent.com/Fankrits/adblock/main/adblock-from-list.user.js
    - Extra cleanup for `speed-manga.com`, `god-manga.com`, `go-manga.com`: https://raw.githubusercontent.com/Fankrits/adblock/main/manga-ad-remover.user.js
 
-## Supported Websites (58 domains)
+## Supported Websites (68 cosmetic domains + network protection)
 
-### Verified Ad-Free After Filter (Audited Dec 2026)
+### Verified Manga & Manhwa Sites (Audited Dec 2026)
 
 | Website | What is removed |
 | --- | --- |
@@ -63,13 +63,31 @@ Use this if you don't run a filter-list adblocker (cosmetic rules only, except e
 
 > `go-manga.com`, `slow-manga.net`, `asurascans.com`, `1668manga.com`, and `mangadex.org` could not be audited live (ISP block or anti-bot challenge). `nekopost.net`, `bkkmanga.com`, and `mangathailand.com` had no rendered ads when checked.
 
+### Verified Anime Streaming Sites (Audited Dec 2026)
+
+| Website | What is removed |
+| --- | --- |
+| `ahdzero.com` | Gambling banner grid, player-area banner stack, floating overlay, gambling redirects (`img-cdn.shirokami.me/ads/` path-scoped; video player preserved) |
+| `anifume.com` | PopAds & Adscore popunder/fingerprinting scripts (`displayvertising.com`, `adsco.re`; video CDN preserved) |
+| `anime-masterx.com` | 34 gambling banners, 3 fixed `.banner-close` overlays, inline promo links (social icons & player preserved) |
+| `anime-seven.com` | Top/player gambling banners and `/pic/webp/` ad images (video player & FB widget preserved) |
+| `anime-th.com` | Gambling pre-roll MP4 host (`googles.video/...`), `whos.amung.us` tracker, player ad overlay/badge on `streaming.tonytonychopper.com` (`.skip-btn` kept visible) |
+| `anime108z.com` | Banner grid (`aside.ad`), sidebar/below-player ad slots, sponsored links (3-column grid & `main.108player.com` player preserved) |
+| `anime5d.com` | `.kln` banners, floating side/bottom bars, in-player overlay, `/banner/` ad CDN (video stream & posters preserved) |
+| `animemomo.com` | `.promo-zone` / `.site-promo` gambling banners and sponsored links (player preserved) |
+| `animeruka.com` | Gambling banner grids, sticky bottom/side floating overlays (incl. inline `!important`), `manage.player24k.com` ad API (player & server tabs preserved) |
+| `fairyanime.net` | `#kosana` banners, floating side/catfish bars, PopAds/Adscore scripts, `streaming.tonytonychopper.com/ads/` (video `/playback/` preserved) |
+| `hit-anime.com` | `#head_ads` gambling banners, `#ads_bottom` sticky overlay, `.adsend`, gambling redirects (`#navbar` & `#fb-share` preserved) |
+
+> `anime-sugoi.com`, `animeyuzu.com`, `animewaku.com`, `anime108.com`, and `animeseven.com` were ISP-blocked on this network; `animekimi.com` and `anichin.cafe` did not resolve; `anime-waku.com` and `anime-zuzu.com` (`suba-anime.com`) were gated by anti-bot verification.
+
 ### Other Covered Manga, Manhwa & Doujin Sites
 
 `108read.com`, `cat300.com`, `cats-translator.com`, `catzaa.com`, `doujin69.com`, `expmanga.com`, `flash-manga.com`, `go-manga.com`, `god-doujin.com`, `god-manga.com`, `haremmanga.net`, `inu-manga.com`, `kapimanga.com`, `lami-manga.com`, `makimaaaaa.com`, `manga-sugoi.com`, `manga-titans.com`, `manga-uptocats.com`, `mangafin.me`, `mangauptocats.com`, `mangauptocats.net`, `manhuakey.com`, `manhwathailand.com`, `mawtoload.com`, `meerkat-doujin.net`, `moodtoon.com`, `murim-manga.com`, `nabee-manga.com`, `ntr-manga.com`, `oredoujin.com`, `oremanga.net`, `ped-manga.com`, `popsmanga.com`, `rose-manga.com`, `sixmanga.com`, `slow-manga.com`, `spy-manga.com`, `tanuki-manga.com`, `thaimanga.net`, `toomtam-manga.com`, `toonhunter.com`, `wasabith.com`
 
 ### Anime, Series & Movie Sites
 
-`anime-sugoi.com`, `animeyuzu.com`, `baan-series.co`, `moviethai.com`
+`anime-sugoi.com`, `animeyuzu.com`, `baan-series.co`, `moviethai.com`, `streaming.tonytonychopper.com` (embed player ad overlay/badge)
 
 ### Network Rules
 

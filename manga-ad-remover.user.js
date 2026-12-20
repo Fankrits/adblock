@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Manga Ad Remover (speed-manga / god-manga / go-manga)
 // @namespace    https://github.com/Fankrits/adblock
-// @version      1.0.0
+// @version      1.1.0
 // @description  Removes banner, floating, popup and tracking ads on speed-manga, god-manga and go-manga.
 // @match        https://speed-manga.com/*
 // @match        https://www.speed-manga.com/*
@@ -25,12 +25,18 @@
   // Ad networks, advertiser domains, tracking hosts and gambling/adult ad keywords.
   // Matched against image/iframe/link URLs and image alt text.
   const AD_PATTERN = new RegExp([
-    'cdend\\.com', 'histats\\.com', 'ibit\\.ly', 'cutt\\.ly', 'cutly\\.ink', 't\\.ly\\b',
-    'df-play\\.com', 'yut\\.red', '123-hd\\.net', 'baanseries',
-    'ufa', 'sbobet', 'sbogool', 'sagame', 'sexy365', 'bacarat', 'baccarat', 'brazil999',
-    'juad888', 'hydra888', 'jinda888', 'blm808', 'bet888', 'wy88', 'dafabet', 'luk666',
-    'pi7', 'paruay', 'aitdedball', 'slot', 'casino', 'lotto',
-    'สล็อต', 'แทงบอล', 'หวย', 'บาคาร่า', 'เว็บตรง', 'คลิปโป๊'
+    'cdend\\.com', 'histats\\.com', 'ibit\\.ly', 'cutt\\.ly', 'cutly\\.ink', 'cutly\\.art',
+    'urll\\.to', 'go2link\\.io', 't\\.ly\\b', 'dtscout\\.com', 'dtscdn\\.com',
+    'df-play\\.com', 'yut\\.red', '123-hd\\.net', 'baanseries', 'images-delivery\\.com',
+    'miku-doujin\\.com/pic/', 'a-ads\\.com', 'pubadx\\.one',
+    'ufa', 'sbobet', 'sbogool', 'sbgool', 'sagame', 'sexy365', 'sexygame', 'bacarat', 'baccarat',
+    'brazil999', 'juad888', 'hydra888', 'jinda888', 'blm808', 'bet888', 'wy88', 'dafabet',
+    'luk666', 'pi7', 'paruay', 'aitdedball', 'lottovipgo', 'huaylike', 'huay900', 'huayhit',
+    'huaypung', 'joker123', 'luzybet', '77jili', 'ccadance', 'casaharb', '8xbet', 'funky99',
+    'amb999', 'phet168', 'vip168', 'panama888', 'lockdown168', 'kingdom66', 'lt432',
+    'befunplay567', 'pigspin', 'pigbet', 'mankong', 'qqq101', '4x4xbet', 'jp365', 'slow289',
+    'miracle55', 'happyvegas', 'the88', 'slot', 'casino', 'lotto',
+    'สล็อต', 'แทงบอล', 'แทงหวย', 'หวย', 'บาคาร่า', 'เว็บตรง', 'คลิปโป๊', 'ทีเด็ดบอล'
   ].join('|'), 'i');
 
   // Elements that are ads on these sites (from observed markup and the adblock filter list).
@@ -38,10 +44,11 @@
     '[id^="custom_html"]', '[id^="advanced_floating_content"]', '[id^="upcat_ads"]',
     '[id^="cat300_ads"]', '[id^="ads_0"]', '[id^="sticky-ads"]', '[id^="animekimiads"]',
     '[id^="bottom_center_ads"]', '#wbnn', '#floating_banner_top', '#bt-ads', '#close-teaser',
-    '#teaserbottom', '#sticky-bottom', '#center_gomanga', '#center_gomanga3',
-    '.center_gomanga', '.center_gomanga3', '.center_gomangasolo3', '.floating_content',
-    '.advanced_floating_content', '.header-ads-section', '.ads-resm', '.gd-ban', '.mt-ad',
-    '.th-ban', '.dessert-frame', '.sponsor-banners', '.ads-float', 'div.ads',
+    '#teaserbottom', '#sticky-bottom', '#sticky-bottom2', '#sticky-bottom3',
+    '#center_gomanga', '#center_gomanga3', '.center_gomanga', '.center_gomanga3',
+    '.center_gomangasolo3', '.floating_content', '.advanced_floating_content',
+    '.header-ads-section', '.ads-resm', '.gd-ban', '.mt-ad', '.th-ban', '.dessert-frame',
+    '.kln', '.tt_bfx', 'a[data-bcl-url]', '.sponsor-banners', '.ads-float', 'div.ads',
     'ins.adsbygoogle', '[class*="advert" i]', '[id*="advert" i]',
     '[class*="sponsor" i]', '[id*="sponsor" i]'
   ];
@@ -94,8 +101,12 @@
       }
     });
 
-    // Text or image links to off-site or ad destinations.
-    document.querySelectorAll('a[href]').forEach((a) => {
+    // Text or image links to off-site or ad destinations (including base64-cloaked links).
+    document.querySelectorAll('a[href], a[data-bcl-url]').forEach((a) => {
+      if (a.hasAttribute('data-bcl-url')) {
+        a.remove();
+        return;
+      }
       const href = a.getAttribute('href');
       if (AD_PATTERN.test(href) || isExternal(href)) a.remove();
     });
